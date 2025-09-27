@@ -13,7 +13,15 @@ public class Average {
      * @param nums an array to be manipulated.
      * @return the average of all the values of nums.
      */
-    public double getAvg(int[] nums){
-        return 0;
+    public double getAvg(int[] nums)
+    {
+        double average = 0;
+
+        for(int i = 0; i < nums.length; i++)
+        {
+            average += (double)nums[i];
+        }
+
+        return average / nums.length;
     }
 }
